@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/tamu-dev/LeetCode/tree/master/0055-jump-game) |
 | [0435-non-overlapping-intervals](https://github.com/tamu-dev/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/tamu-dev/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tamu-dev/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/tamu-dev/LeetCode/tree/master/0435-non-overlapping-intervals) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tamu-dev/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tamu-dev/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tamu-dev/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/tamu-dev/LeetCode/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Sorting
 |  |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/tamu-dev/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tamu-dev/LeetCode/tree/master/0217-contains-duplicate) |
 | [0435-non-overlapping-intervals](https://github.com/tamu-dev/LeetCode/tree/master/0435-non-overlapping-intervals) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tamu-dev/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Quicksort
 |  |
 | ------- |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/tamu-dev/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/tamu-dev/LeetCode/tree/master/0069-sqrtx) |
 | [1922-count-good-numbers](https://github.com/tamu-dev/LeetCode/tree/master/1922-count-good-numbers) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tamu-dev/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/tamu-dev/LeetCode/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Recursion
 |  |
