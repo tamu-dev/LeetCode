@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/tamu-dev/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/tamu-dev/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/tamu-dev/LeetCode/tree/master/0069-sqrtx) |
+| [0672-bulb-switcher-ii](https://github.com/tamu-dev/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1922-count-good-numbers](https://github.com/tamu-dev/LeetCode/tree/master/1922-count-good-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tamu-dev/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/tamu-dev/LeetCode/tree/master/4061-minimum-queen-moves-to-reach-target) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/tamu-dev/LeetCode/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/tamu-dev/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -219,4 +221,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/tamu-dev/LeetCode/tree/master/0042-trapping-rain-water) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/tamu-dev/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/tamu-dev/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
