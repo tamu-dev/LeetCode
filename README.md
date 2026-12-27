@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/tamu-dev/LeetCode/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/tamu-dev/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [3894-traffic-signal-color](https://github.com/tamu-dev/LeetCode/tree/master/3894-traffic-signal-color) |
 | [4102-count-valid-substrings-i](https://github.com/tamu-dev/LeetCode/tree/master/4102-count-valid-substrings-i) |
 ## Dynamic Programming
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/tamu-dev/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1922-count-good-numbers](https://github.com/tamu-dev/LeetCode/tree/master/1922-count-good-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/tamu-dev/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/tamu-dev/LeetCode/tree/master/3894-traffic-signal-color) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/tamu-dev/LeetCode/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Recursion
 |  |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/tamu-dev/LeetCode/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tamu-dev/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/tamu-dev/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/tamu-dev/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Bubble Sort
 |  |
 | ------- |
