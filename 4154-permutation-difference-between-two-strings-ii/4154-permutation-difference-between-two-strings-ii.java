@@ -1,33 +1,23 @@
 class Solution {
     public long findPermutationDifference(String s, String t) {
-        Map<Character, List<Integer>> map1 = new HashMap<>();
-        Map<Character, List<Integer>> map2 = new HashMap<>();
-
-        for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
-
-            map1.putIfAbsent(ch, new ArrayList<>());
-            map1.get(ch).add(i);
+        int n = s.length();
+        List <Integer>[] listOne = new ArrayList[26];
+        List <Integer>[] listTwo = new ArrayList[26];
+        for(int c=0;c<26;c++){
+            listOne[c] = new ArrayList<>();
+            listTwo[c] = new ArrayList<>();
+        }
+        for(int i=0;i<n;i++){
+            listOne[s.charAt(i)-'a'].add(i);
+            listTwo[t.charAt(i)-'a'].add(i);
         }
 
-        for (int i = 0; i < t.length(); i++) {
-            char ch = t.charAt(i);
-
-            map2.putIfAbsent(ch, new ArrayList<>());
-            map2.get(ch).add(i);
-        }
-
-        long sum = 0;
-        for(char ch : map1.keySet()){
-            List<Integer> list1 = map1.get(ch);
-            List<Integer> list2 = map2.get(ch);
-
-            for(int i=0;i<list1.size();i++){
-                long diff = Math.abs(list1.get(i) - list2.get(i));
-
-                sum += diff;
+        long ans = 0;
+        for(int c=0;c<26;c++){
+            for(int k=0;k<listOne[c].size();k++){
+                ans += Math.abs(listOne[c].get(k) - listTwo[c].get(k));
             }
         }
-        return sum;
+        return ans;
     }
 }
